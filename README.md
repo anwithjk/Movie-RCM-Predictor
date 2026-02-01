@@ -1,2 +1,3 @@
-# Movie-RCM-Predictor
-This project focuses on building a Movie Recommendation System (RCM) that predicts user preferences and suggests movies they are most likely to enjoy. By leveraging machine learning techniques and collaborative filtering, the system analyzes user ratings, movie metadata, and viewing patterns to generate personalized recommendations.
+# Movie_RCM
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/bda7f8cf-a29f-4c27-9342-703b675281f8" />
